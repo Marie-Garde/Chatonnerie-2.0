@@ -44,7 +44,7 @@ const visibilityOptions = computed(() => [
   {
     id: 'duo' as const,
     label: VISIBILITY_LABELS.duo,
-    description: `${partnerName.value} ne peut pas la lire. En séance à deux, Claude s'en sert pour vous accompagner, sans la citer ni la dévoiler.`,
+    description: `${partnerName.value} ne peut pas la lire. En séance à deux, Claude s'appuie dessus librement (il peut la rappeler ou la citer si c'est utile), sauf ce que tu as marqué « [À ne pas dire à ${partnerName.value}] ».`,
   },
   {
     id: 'shared' as const,
